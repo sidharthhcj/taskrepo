@@ -1,0 +1,13 @@
+#task 4 evluate model
+
+# i evaluate models accurace precsion call,fi score i also checked matrix analyzed prediction
+from sktlearn.metrics import(
+accuracy_score,precision_score,recall_score,f1_score,roc_auc_score
+)
+
+prediction=(best_probability>=0.5).asType(int)
+
+print("accuracy")
+print("presicion")
+print("recall")
+print("f1-score")
